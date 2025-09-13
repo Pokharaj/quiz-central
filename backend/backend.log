@@ -1,0 +1,5066 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.quizcentral:quiz-central-backend >----------------
+[INFO] Building Quiz Central Backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.4.0:run (default-cli) > test-compile @ quiz-central-backend >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ quiz-central-backend ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ quiz-central-backend ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 26 source files with javac [debug parameters release 21] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ quiz-central-backend ---
+[INFO] skip non existing resourceDirectory /Users/pokharaj./projects/quiz-central/backend/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ quiz-central-backend ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 21] to target/test-classes
+[INFO] 
+[INFO] <<< spring-boot:3.4.0:run (default-cli) < test-compile @ quiz-central-backend <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.4.0:run (default-cli) @ quiz-central-backend ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.0)
+
+2025-09-11T23:25:51.753+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] c.q.b.QuizCentralBackendApplication      : Starting QuizCentralBackendApplication using Java 21.0.7 with PID 25654 (/Users/pokharaj./projects/quiz-central/backend/target/classes started by pokharaj. in /Users/pokharaj./projects/quiz-central/backend)
+2025-09-11T23:25:51.754+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] c.q.b.QuizCentralBackendApplication      : No active profile set, falling back to 1 default profile: "default"
+2025-09-11T23:25:51.772+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-11T23:25:51.772+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-11T23:25:52.158+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-11T23:25:52.185+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 23 ms. Found 4 JPA repository interfaces.
+2025-09-11T23:25:52.425+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 3001 (http)
+2025-09-11T23:25:52.434+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-11T23:25:52.434+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.33]
+2025-09-11T23:25:52.455+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-11T23:25:52.455+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 683 ms
+2025-09-11T23:25:52.470+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-11T23:25:52.568+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:quizdb user=SA
+2025-09-11T23:25:52.569+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-11T23:25:52.574+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:quizdb'
+2025-09-11T23:25:52.637+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-11T23:25:52.665+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.2.Final
+2025-09-11T23:25:52.688+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-11T23:25:52.808+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-11T23:25:52.830+05:30  WARN 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-11T23:25:52.836+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-11T23:25:53.250+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-11T23:25:53.256+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    drop table if exists questions cascade 
+Hibernate: 
+    drop table if exists questions cascade 
+2025-09-11T23:25:53.258+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    drop table if exists quiz_attempts cascade 
+Hibernate: 
+    drop table if exists quiz_attempts cascade 
+2025-09-11T23:25:53.258+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    drop table if exists quizzes cascade 
+Hibernate: 
+    drop table if exists quizzes cascade 
+2025-09-11T23:25:53.258+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    drop table if exists users cascade 
+Hibernate: 
+    drop table if exists users cascade 
+2025-09-11T23:25:53.260+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    create table questions (
+        correct_answer integer not null check (correct_answer>=0),
+        id bigint generated by default as identity,
+        quiz_id bigint not null,
+        explanation varchar(1000),
+        question_text varchar(1000) not null,
+        options_json TEXT not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table questions (
+        correct_answer integer not null check (correct_answer>=0),
+        id bigint generated by default as identity,
+        quiz_id bigint not null,
+        explanation varchar(1000),
+        question_text varchar(1000) not null,
+        options_json TEXT not null,
+        primary key (id)
+    )
+2025-09-11T23:25:53.265+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    create table quiz_attempts (
+        score integer not null check (score>=0),
+        time_spent integer not null check (time_spent>=0),
+        completed_at timestamp(6) not null,
+        id bigint generated by default as identity,
+        quiz_id bigint not null,
+        user_id bigint not null,
+        answers_json TEXT not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table quiz_attempts (
+        score integer not null check (score>=0),
+        time_spent integer not null check (time_spent>=0),
+        completed_at timestamp(6) not null,
+        id bigint generated by default as identity,
+        quiz_id bigint not null,
+        user_id bigint not null,
+        answers_json TEXT not null,
+        primary key (id)
+    )
+2025-09-11T23:25:53.266+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    create table quizzes (
+        duration integer not null check ((duration>=1) and (duration<=180)),
+        created_at timestamp(6),
+        id bigint generated by default as identity,
+        updated_at timestamp(6),
+        category varchar(100) not null,
+        title varchar(200) not null,
+        description varchar(1000) not null,
+        difficulty enum ('EASY','HARD','MEDIUM') not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table quizzes (
+        duration integer not null check ((duration>=1) and (duration<=180)),
+        created_at timestamp(6),
+        id bigint generated by default as identity,
+        updated_at timestamp(6),
+        category varchar(100) not null,
+        title varchar(200) not null,
+        description varchar(1000) not null,
+        difficulty enum ('EASY','HARD','MEDIUM') not null,
+        primary key (id)
+    )
+2025-09-11T23:25:53.267+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    create table users (
+        created_at timestamp(6),
+        id bigint generated by default as identity,
+        username varchar(50) not null unique,
+        email varchar(255) not null unique,
+        primary key (id)
+    )
+Hibernate: 
+    create table users (
+        created_at timestamp(6),
+        id bigint generated by default as identity,
+        username varchar(50) not null unique,
+        email varchar(255) not null unique,
+        primary key (id)
+    )
+2025-09-11T23:25:53.268+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists questions 
+       add constraint FKn3gvco4b0kewxc0bywf1igfms 
+       foreign key (quiz_id) 
+       references quizzes
+Hibernate: 
+    alter table if exists questions 
+       add constraint FKn3gvco4b0kewxc0bywf1igfms 
+       foreign key (quiz_id) 
+       references quizzes
+2025-09-11T23:25:53.272+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists quiz_attempts 
+       add constraint FKfwipvfipnnwsoacoyv5k7fbxc 
+       foreign key (quiz_id) 
+       references quizzes
+Hibernate: 
+    alter table if exists quiz_attempts 
+       add constraint FKfwipvfipnnwsoacoyv5k7fbxc 
+       foreign key (quiz_id) 
+       references quizzes
+2025-09-11T23:25:53.273+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists quiz_attempts 
+       add constraint FKpj4a9hw0iv1mo1ut6rppg594u 
+       foreign key (user_id) 
+       references users
+Hibernate: 
+    alter table if exists quiz_attempts 
+       add constraint FKpj4a9hw0iv1mo1ut6rppg594u 
+       foreign key (user_id) 
+       references users
+2025-09-11T23:25:53.275+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-11T23:25:53.376+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-11T23:25:53.719+05:30  WARN 25654 --- [Quiz Central Backend] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-11T23:25:53.962+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-09-11T23:25:53.977+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 3001 (http) with context path '/'
+2025-09-11T23:25:53.982+05:30  INFO 25654 --- [Quiz Central Backend] [  restartedMain] c.q.b.QuizCentralBackendApplication      : Started QuizCentralBackendApplication in 2.423 seconds (process running for 2.683)
+2025-09-11T23:25:54.006+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    select
+        count(*) 
+    from
+        quizzes q1_0
+Hibernate: 
+    select
+        count(*) 
+    from
+        quizzes q1_0
+2025-09-11T23:25:54.045+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (created_at, email, username, id) 
+    values
+        (?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        users
+        (created_at, email, username, id) 
+    values
+        (?, ?, ?, default)
+2025-09-11T23:25:54.073+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        quizzes
+        (category, created_at, description, difficulty, duration, title, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        quizzes
+        (category, created_at, description, difficulty, duration, title, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+2025-09-11T23:25:54.076+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+2025-09-11T23:25:54.078+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+2025-09-11T23:25:54.079+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+2025-09-11T23:25:54.081+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        quizzes
+        (category, created_at, description, difficulty, duration, title, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        quizzes
+        (category, created_at, description, difficulty, duration, title, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+2025-09-11T23:25:54.083+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+2025-09-11T23:25:54.084+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+2025-09-11T23:25:54.084+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+2025-09-11T23:25:54.085+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        quizzes
+        (category, created_at, description, difficulty, duration, title, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        quizzes
+        (category, created_at, description, difficulty, duration, title, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+2025-09-11T23:25:54.086+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+2025-09-11T23:25:54.086+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+2025-09-11T23:25:54.087+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        quizzes
+        (category, created_at, description, difficulty, duration, title, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        quizzes
+        (category, created_at, description, difficulty, duration, title, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+2025-09-11T23:25:54.088+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+2025-09-11T23:25:54.088+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+✅ Sample data has been initialized successfully!
+2025-09-11T23:25:54.089+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    select
+        count(*) 
+    from
+        quizzes q1_0
+Hibernate: 
+    select
+        count(*) 
+    from
+        quizzes q1_0
+📊 Created 4 quizzes
+2025-09-11T23:25:54.091+05:30 DEBUG 25654 --- [Quiz Central Backend] [  restartedMain] org.hibernate.SQL                        : 
+    select
+        count(*) 
+    from
+        users u1_0
+Hibernate: 
+    select
+        count(*) 
+    from
+        users u1_0
+👤 Created 1 user(s)
+2025-09-12T01:19:45.548+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m49s682ms).
+2025-09-12T02:15:27.963+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s410ms).
+2025-09-12T02:18:07.735+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m39s775ms).
+2025-09-12T02:35:28.913+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m51s176ms).
+2025-09-12T02:51:29.339+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s420ms).
+2025-09-12T03:06:59.759+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s420ms).
+2025-09-12T03:22:59.570+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m29s815ms).
+2025-09-12T03:38:59.996+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s419ms).
+2025-09-12T03:54:30.428+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s432ms).
+2025-09-12T04:10:30.920+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s484ms).
+2025-09-12T04:21:21.596+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=10m50s677ms).
+2025-09-12T04:37:22.137+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s531ms).
+2025-09-12T04:52:51.984+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m29s847ms).
+2025-09-12T05:08:52.431+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s433ms).
+2025-09-12T05:22:36.768+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m44s337ms).
+2025-09-12T05:38:07.231+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s464ms).
+2025-09-12T05:54:07.117+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m29s866ms).
+2025-09-12T06:09:37.552+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s433ms).
+2025-09-12T06:23:28.880+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m21s347ms).
+2025-09-12T06:39:29.319+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s433ms).
+2025-09-12T06:54:59.750+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s430ms).
+2025-09-12T07:11:00.172+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s412ms).
+2025-09-12T07:24:20.969+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m20s797ms).
+2025-09-12T07:40:21.373+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s393ms).
+2025-09-12T07:55:51.209+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m29s837ms).
+2025-09-12T08:11:51.116+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m29s884ms).
+2025-09-12T08:25:42.437+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m21s311ms).
+2025-09-12T08:41:12.991+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s556ms).
+2025-09-12T08:57:13.415+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s415ms).
+2025-09-12T09:12:43.217+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m29s802ms).
+2025-09-12T09:16:27.430+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m14s194ms).
+2025-09-12T09:26:42.500+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=8m7s255ms).
+2025-09-12T09:42:12.897+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s398ms).
+2025-09-12T09:58:13.267+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s362ms).
+2025-09-12T10:07:59.764+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m46s496ms).
+2025-09-12T10:24:00.169+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s394ms).
+2025-09-12T10:27:24.854+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m24s685ms).
+2025-09-12T10:43:25.384+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s525ms).
+2025-09-12T10:58:55.800+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s416ms).
+2025-09-12T11:14:25.629+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m29s829ms).
+2025-09-12T11:28:41.065+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m45s420ms).
+2025-09-12T11:44:10.954+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m29s888ms).
+2025-09-12T12:00:11.355+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s392ms).
+2025-09-12T12:15:41.827+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s473ms).
+2025-09-12T12:29:26.542+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m44s714ms).
+2025-09-12T12:45:27.055+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s508ms).
+2025-09-12T13:00:57.480+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s424ms).
+2025-09-12T13:16:57.306+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m29s812ms).
+2025-09-12T13:30:27.163+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m59s847ms).
+2025-09-12T13:46:27.554+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s382ms).
+2025-09-12T14:01:57.992+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s438ms).
+2025-09-12T14:17:57.799+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m29s797ms).
+2025-09-12T14:31:19.351+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m21s552ms).
+2025-09-12T14:47:19.658+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s297ms).
+2025-09-12T15:03:20.126+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s460ms).
+2025-09-12T15:18:49.931+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m29s805ms).
+2025-09-12T15:32:41.485+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m21s557ms).
+2025-09-12T15:48:11.948+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s463ms).
+2025-09-12T16:04:11.875+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m29s887ms).
+2025-09-12T16:05:51.284+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m39s412ms).
+2025-09-12T16:21:51.661+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s360ms).
+2025-09-12T16:48:47.291+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=26m25s614ms).
+2025-09-12T17:05:21.596+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s535ms).
+2025-09-12T17:21:22.039+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s433ms).
+2025-09-12T17:34:43.884+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m51s838ms).
+2025-09-12T17:50:14.371+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s488ms).
+2025-09-12T18:07:36.493+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m52s116ms).
+2025-09-12T18:20:59.353+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m22s860ms).
+2025-09-12T18:24:53.440+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m24s76ms).
+2025-09-12T18:25:42.614+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=49s175ms).
+2025-09-12T18:35:30.649+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m18s28ms).
+2025-09-12T18:37:19.485+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m18s827ms).
+2025-09-12T18:39:33.163+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m13s678ms).
+2025-09-12T18:41:05.452+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m2s285ms).
+2025-09-12T18:44:16.359+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m10s908ms).
+2025-09-12T19:00:14.970+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m28s601ms).
+2025-09-12T19:03:44.661+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m29s690ms).
+2025-09-12T19:08:43.132+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m58s471ms).
+2025-09-12T19:24:43.712+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s575ms).
+2025-09-12T19:36:20.367+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m36s655ms).
+2025-09-12T19:54:19.139+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m28s762ms).
+2025-09-12T20:09:50.576+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m31s437ms).
+2025-09-12T20:11:11.578+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m21s2ms).
+2025-09-12T20:12:29.126+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=47s536ms).
+2025-09-12T20:13:39.602+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m10s476ms).
+2025-09-12T20:29:39.944+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s331ms).
+2025-09-12T20:37:26.040+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m46s84ms).
+2025-09-12T20:47:52.194+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m56s146ms).
+2025-09-12T20:49:41.216+05:30  INFO 25654 --- [Quiz Central Backend] [nio-3001-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-12T20:49:41.216+05:30  INFO 25654 --- [Quiz Central Backend] [nio-3001-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-12T20:49:41.219+05:30  INFO 25654 --- [Quiz Central Backend] [nio-3001-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-09-12T20:49:41.257+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T20:49:41.269+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:49:41.278+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:49:41.279+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:49:41.279+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:50:55.738+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-5] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T20:50:55.746+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-5] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:50:55.750+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-5] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:50:55.752+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-5] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:50:55.752+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-5] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:50:55.763+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T20:50:55.765+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:50:55.766+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:50:55.768+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:50:55.771+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:51:19.819+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+2025-09-12T20:51:19.833+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-8] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+2025-09-12T20:51:51.298+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+2025-09-12T20:51:51.303+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.username 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.username 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-09-12T20:51:51.310+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    insert 
+    into
+        quiz_attempts
+        (answers_json, completed_at, quiz_id, score, time_spent, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        quiz_attempts
+        (answers_json, completed_at, quiz_id, score, time_spent, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+2025-09-12T20:51:51.333+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        qa1_0.id,
+        qa1_0.answers_json,
+        qa1_0.completed_at,
+        qa1_0.quiz_id,
+        qa1_0.score,
+        qa1_0.time_spent,
+        qa1_0.user_id 
+    from
+        quiz_attempts qa1_0 
+    where
+        qa1_0.id=?
+Hibernate: 
+    select
+        qa1_0.id,
+        qa1_0.answers_json,
+        qa1_0.completed_at,
+        qa1_0.quiz_id,
+        qa1_0.score,
+        qa1_0.time_spent,
+        qa1_0.user_id 
+    from
+        quiz_attempts qa1_0 
+    where
+        qa1_0.id=?
+2025-09-12T20:51:51.338+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+2025-09-12T20:51:51.349+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-2] org.hibernate.SQL                        : 
+    select
+        qa1_0.id,
+        qa1_0.answers_json,
+        qa1_0.completed_at,
+        qa1_0.quiz_id,
+        qa1_0.score,
+        qa1_0.time_spent,
+        qa1_0.user_id 
+    from
+        quiz_attempts qa1_0 
+    where
+        qa1_0.id=?
+Hibernate: 
+    select
+        qa1_0.id,
+        qa1_0.answers_json,
+        qa1_0.completed_at,
+        qa1_0.quiz_id,
+        qa1_0.score,
+        qa1_0.time_spent,
+        qa1_0.user_id 
+    from
+        quiz_attempts qa1_0 
+    where
+        qa1_0.id=?
+2025-09-12T20:51:51.350+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-2] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+2025-09-12T20:52:19.224+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-3] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T20:52:19.237+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-3] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:52:19.241+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-3] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:52:19.242+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-3] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:52:19.242+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-3] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:52:19.252+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-4] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T20:52:19.253+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-4] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:52:19.254+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-4] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:52:19.254+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-4] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:52:19.255+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-4] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:24.884+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-8] org.hibernate.SQL                        : 
+    insert 
+    into
+        quizzes
+        (category, created_at, description, difficulty, duration, title, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        quizzes
+        (category, created_at, description, difficulty, duration, title, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+2025-09-12T20:54:24.886+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-8] org.hibernate.SQL                        : 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        questions
+        (correct_answer, explanation, options_json, question_text, quiz_id, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+2025-09-12T20:54:24.902+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T20:54:24.905+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:24.905+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:24.906+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:24.906+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:24.906+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:24.909+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T20:54:24.910+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:24.910+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:24.911+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:24.911+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:24.912+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:39.202+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+2025-09-12T20:54:39.208+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-2] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+2025-09-12T20:54:47.896+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-3] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+2025-09-12T20:54:47.898+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-3] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.username 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.username 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-09-12T20:54:47.901+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-3] org.hibernate.SQL                        : 
+    insert 
+    into
+        quiz_attempts
+        (answers_json, completed_at, quiz_id, score, time_spent, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        quiz_attempts
+        (answers_json, completed_at, quiz_id, score, time_spent, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+2025-09-12T20:54:47.918+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-4] org.hibernate.SQL                        : 
+    select
+        qa1_0.id,
+        qa1_0.answers_json,
+        qa1_0.completed_at,
+        qa1_0.quiz_id,
+        qa1_0.score,
+        qa1_0.time_spent,
+        qa1_0.user_id 
+    from
+        quiz_attempts qa1_0 
+    where
+        qa1_0.id=?
+Hibernate: 
+    select
+        qa1_0.id,
+        qa1_0.answers_json,
+        qa1_0.completed_at,
+        qa1_0.quiz_id,
+        qa1_0.score,
+        qa1_0.time_spent,
+        qa1_0.user_id 
+    from
+        quiz_attempts qa1_0 
+    where
+        qa1_0.id=?
+2025-09-12T20:54:47.920+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-4] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+2025-09-12T20:54:47.928+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-5] org.hibernate.SQL                        : 
+    select
+        qa1_0.id,
+        qa1_0.answers_json,
+        qa1_0.completed_at,
+        qa1_0.quiz_id,
+        qa1_0.score,
+        qa1_0.time_spent,
+        qa1_0.user_id 
+    from
+        quiz_attempts qa1_0 
+    where
+        qa1_0.id=?
+Hibernate: 
+    select
+        qa1_0.id,
+        qa1_0.answers_json,
+        qa1_0.completed_at,
+        qa1_0.quiz_id,
+        qa1_0.score,
+        qa1_0.time_spent,
+        qa1_0.user_id 
+    from
+        quiz_attempts qa1_0 
+    where
+        qa1_0.id=?
+2025-09-12T20:54:47.929+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-5] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+2025-09-12T20:54:53.400+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T20:54:53.402+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:53.403+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:53.404+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:53.405+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:53.406+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:53.411+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T20:54:53.413+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:53.414+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:53.416+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:53.417+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:54:53.418+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:33.926+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T20:56:33.931+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:33.934+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:33.935+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:33.938+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:33.940+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:33.946+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T20:56:33.947+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:33.947+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:33.948+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:33.949+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:33.949+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:35.605+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-2] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+2025-09-12T20:56:35.611+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-3] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+2025-09-12T20:56:54.323+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-4] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T20:56:54.326+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-4] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:54.328+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-4] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:54.329+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-4] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:54.330+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-4] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:54.331+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-4] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:54.336+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-5] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T20:56:54.341+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-5] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:54.343+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-5] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:54.351+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-5] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:54.356+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-5] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:56:54.361+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-5] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:11.695+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T20:57:11.697+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:11.698+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:11.699+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:11.699+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:11.700+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:11.706+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T20:57:11.707+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:11.708+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:11.709+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:11.709+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:11.710+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:25.364+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T20:57:25.365+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:25.367+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:25.367+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:25.368+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:25.369+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:25.375+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T20:57:25.376+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:25.377+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:25.379+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:25.380+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:57:25.381+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:58:54.230+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-2] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T20:58:54.237+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-2] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:58:54.239+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-2] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:58:54.239+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-2] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:58:54.239+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-2] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T20:58:54.239+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-2] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:02:02.680+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T21:02:02.689+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:02:02.692+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:02:02.694+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:02:02.694+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:02:02.695+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:02:02.701+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T21:02:02.702+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:02:02.702+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:02:02.703+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:02:02.704+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:02:02.704+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:02:14.579+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-8] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+2025-09-12T21:02:14.585+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-9] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+2025-09-12T21:02:19.693+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+2025-09-12T21:02:19.696+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.username 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.username 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-09-12T21:02:19.700+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    insert 
+    into
+        quiz_attempts
+        (answers_json, completed_at, quiz_id, score, time_spent, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        quiz_attempts
+        (answers_json, completed_at, quiz_id, score, time_spent, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+2025-09-12T21:02:19.721+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-2] org.hibernate.SQL                        : 
+    select
+        qa1_0.id,
+        qa1_0.answers_json,
+        qa1_0.completed_at,
+        qa1_0.quiz_id,
+        qa1_0.score,
+        qa1_0.time_spent,
+        qa1_0.user_id 
+    from
+        quiz_attempts qa1_0 
+    where
+        qa1_0.id=?
+Hibernate: 
+    select
+        qa1_0.id,
+        qa1_0.answers_json,
+        qa1_0.completed_at,
+        qa1_0.quiz_id,
+        qa1_0.score,
+        qa1_0.time_spent,
+        qa1_0.user_id 
+    from
+        quiz_attempts qa1_0 
+    where
+        qa1_0.id=?
+2025-09-12T21:02:19.722+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-2] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+2025-09-12T21:02:19.728+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-3] org.hibernate.SQL                        : 
+    select
+        qa1_0.id,
+        qa1_0.answers_json,
+        qa1_0.completed_at,
+        qa1_0.quiz_id,
+        qa1_0.score,
+        qa1_0.time_spent,
+        qa1_0.user_id 
+    from
+        quiz_attempts qa1_0 
+    where
+        qa1_0.id=?
+Hibernate: 
+    select
+        qa1_0.id,
+        qa1_0.answers_json,
+        qa1_0.completed_at,
+        qa1_0.quiz_id,
+        qa1_0.score,
+        qa1_0.time_spent,
+        qa1_0.user_id 
+    from
+        quiz_attempts qa1_0 
+    where
+        qa1_0.id=?
+2025-09-12T21:02:19.729+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-3] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at,
+        q2_0.quiz_id,
+        q2_0.id,
+        q2_0.correct_answer,
+        q2_0.explanation,
+        q2_0.options_json,
+        q2_0.question_text 
+    from
+        quizzes q1_0 
+    left join
+        questions q2_0 
+            on q1_0.id=q2_0.quiz_id 
+    where
+        q1_0.id=?
+2025-09-12T21:37:19.374+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T21:37:19.401+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:37:19.410+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:37:19.411+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:37:19.412+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:37:19.413+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-6] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:37:19.426+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-12T21:37:19.437+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:37:19.438+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:37:19.439+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:37:19.440+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T21:37:19.440+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-7] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-12T22:46:30.283+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m56s594ms).
+2025-09-12T23:19:30.728+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s312ms).
+2025-09-12T23:35:44.465+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m13s739ms).
+2025-09-12T23:51:14.251+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m29s786ms).
+2025-09-12T23:54:51.876+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m7s622ms).
+2025-09-13T00:10:22.236+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m30s360ms).
+2025-09-13T00:25:51.384+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m29s147ms).
+2025-09-13T00:29:58.519+05:30  WARN 25654 --- [Quiz Central Backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m7s136ms).
+2025-09-13T00:30:42.406+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-13T00:30:42.419+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-13T00:30:42.422+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-13T00:30:42.423+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-13T00:30:42.424+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-13T00:30:42.424+05:30 DEBUG 25654 --- [Quiz Central Backend] [nio-3001-exec-1] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-13T00:30:42.436+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.category,
+        q1_0.created_at,
+        q1_0.description,
+        q1_0.difficulty,
+        q1_0.duration,
+        q1_0.title,
+        q1_0.updated_at 
+    from
+        quizzes q1_0 
+    order by
+        q1_0.created_at desc
+2025-09-13T00:30:42.440+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-13T00:30:42.442+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-13T00:30:42.445+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-13T00:30:42.447+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-13T00:30:42.448+05:30 DEBUG 25654 --- [Quiz Central Backend] [io-3001-exec-10] org.hibernate.SQL                        : 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+Hibernate: 
+    select
+        q1_0.quiz_id,
+        q1_0.id,
+        q1_0.correct_answer,
+        q1_0.explanation,
+        q1_0.options_json,
+        q1_0.question_text 
+    from
+        questions q1_0 
+    where
+        q1_0.quiz_id=?
+2025-09-13T00:31:57.985+05:30  INFO 25654 --- [Quiz Central Backend] [ionShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-13T00:31:58.004+05:30  INFO 25654 --- [Quiz Central Backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-13T00:31:58.011+05:30  INFO 25654 --- [Quiz Central Backend] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13T00:31:58.015+05:30 DEBUG 25654 --- [Quiz Central Backend] [ionShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists questions cascade 
+Hibernate: 
+    drop table if exists questions cascade 
+2025-09-13T00:31:58.018+05:30 DEBUG 25654 --- [Quiz Central Backend] [ionShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists quiz_attempts cascade 
+Hibernate: 
+    drop table if exists quiz_attempts cascade 
+2025-09-13T00:31:58.018+05:30 DEBUG 25654 --- [Quiz Central Backend] [ionShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists quizzes cascade 
+Hibernate: 
+    drop table if exists quizzes cascade 
+2025-09-13T00:31:58.018+05:30 DEBUG 25654 --- [Quiz Central Backend] [ionShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists users cascade 
+Hibernate: 
+    drop table if exists users cascade 
+2025-09-13T00:31:58.025+05:30  WARN 25654 --- [Quiz Central Backend] [ionShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]
+2025-09-13T00:31:58.025+05:30  INFO 25654 --- [Quiz Central Backend] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-13T00:31:58.026+05:30  INFO 25654 --- [Quiz Central Backend] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
