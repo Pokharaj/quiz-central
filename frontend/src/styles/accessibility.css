@@ -1,0 +1,404 @@
+/* Accessibility styles */
+
+/* Skip link styles */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 6px;
+  background: #3b82f6;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  z-index: 1000;
+  font-weight: 600;
+  transition: top 0.3s;
+}
+
+.skip-link:focus {
+  top: 6px;
+}
+
+/* Screen reader only content */
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.sr-only.focus:not(.sr-only) {
+  position: static !important;
+  width: auto !important;
+  height: auto !important;
+  padding: inherit !important;
+  margin: inherit !important;
+  overflow: visible !important;
+  clip: auto !important;
+  white-space: inherit !important;
+}
+
+/* High contrast mode */
+html.high-contrast {
+  --primary-50: #ffffff;
+  --primary-100: #f0f0f0;
+  --primary-200: #e0e0e0;
+  --primary-300: #d0d0d0;
+  --primary-400: #c0c0c0;
+  --primary-500: #ffffff;
+  --primary-600: #e0e0e0;
+  --primary-700: #c0c0c0;
+  --primary-800: #a0a0a0;
+  --primary-900: #808080;
+
+  --dark-50: #ffffff;
+  --dark-100: #f8f8f8;
+  --dark-200: #f0f0f0;
+  --dark-300: #e8e8e8;
+  --dark-400: #e0e0e0;
+  --dark-500: #d8d8d8;
+  --dark-600: #d0d0d0;
+  --dark-700: #c8c8c8;
+  --dark-800: #404040;
+  --dark-900: #202020;
+  --dark-950: #000000;
+
+  --success-400: #00ff00;
+  --warning-400: #ffff00;
+  --danger-400: #ff0000;
+  --info-400: #00ffff;
+}
+
+html.high-contrast * {
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+html.high-contrast button,
+html.high-contrast input,
+html.high-contrast select,
+html.high-contrast textarea {
+  border: 2px solid #ffffff !important;
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+html.high-contrast button:hover,
+html.high-contrast input:focus,
+html.high-contrast select:focus,
+html.high-contrast textarea:focus {
+  border-color: #ffff00 !important;
+  background-color: #000000 !important;
+}
+
+html.high-contrast a {
+  color: #00ffff !important;
+  text-decoration: underline !important;
+}
+
+html.high-contrast a:visited {
+  color: #ff00ff !important;
+}
+
+html.high-contrast a:hover,
+html.high-contrast a:focus {
+  color: #ffff00 !important;
+  background-color: #000000 !important;
+}
+
+/* Font size controls */
+html.font-small {
+  font-size: 14px;
+}
+
+html.font-medium {
+  font-size: 16px;
+}
+
+html.font-large {
+  font-size: 18px;
+}
+
+html.font-xlarge {
+  font-size: 20px;
+}
+
+/* Enhanced focus indicators */
+html.enhanced-focus *:focus {
+  outline: 3px solid #3b82f6 !important;
+  outline-offset: 2px !important;
+  border-radius: 4px;
+}
+
+html.enhanced-focus button:focus,
+html.enhanced-focus [role="button"]:focus {
+  outline: 3px solid #fbbf24 !important;
+}
+
+html.enhanced-focus input:focus,
+html.enhanced-focus select:focus,
+html.enhanced-focus textarea:focus {
+  outline: 3px solid #10b981 !important;
+}
+
+html.enhanced-focus a:focus {
+  outline: 3px solid #3b82f6 !important;
+  background-color: rgba(59, 130, 246, 0.1);
+}
+
+/* Reduced motion */
+html.reduce-motion *,
+html.reduce-motion *::before,
+html.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  transition-delay: 0ms !important;
+  scroll-behavior: auto !important;
+}
+
+html.reduce-motion .animate-spin {
+  animation: none !important;
+}
+
+html.reduce-motion .animate-pulse {
+  animation: none !important;
+}
+
+html.reduce-motion .animate-bounce {
+  animation: none !important;
+}
+
+/* Screen reader optimizations */
+html.screen-reader-optimized {
+  /* Increase line height for better readability */
+  line-height: 1.8 !important;
+}
+
+html.screen-reader-optimized h1,
+html.screen-reader-optimized h2,
+html.screen-reader-optimized h3,
+html.screen-reader-optimized h4,
+html.screen-reader-optimized h5,
+html.screen-reader-optimized h6 {
+  margin-bottom: 1rem !important;
+  margin-top: 1.5rem !important;
+}
+
+html.screen-reader-optimized p {
+  margin-bottom: 1rem !important;
+}
+
+html.screen-reader-optimized ul,
+html.screen-reader-optimized ol {
+  margin-bottom: 1rem !important;
+  padding-left: 2rem !important;
+}
+
+html.screen-reader-optimized li {
+  margin-bottom: 0.5rem !important;
+}
+
+/* Keyboard navigation enhancements */
+html.keyboard-navigation {
+  /* Ensure focus is always visible during keyboard navigation */
+}
+
+body.keyboard-focus *:focus {
+  outline: 3px solid #3b82f6 !important;
+  outline-offset: 2px !important;
+}
+
+/* Remove focus outline when not using keyboard */
+body:not(.keyboard-focus) *:focus {
+  outline: none;
+}
+
+/* Quiz-specific accessibility enhancements */
+
+/* Better contrast for quiz options */
+.quiz-option {
+  border: 2px solid transparent;
+  transition: all var(--motion-duration, 300ms) ease;
+}
+
+.quiz-option:hover {
+  border-color: rgba(59, 130, 246, 0.5);
+}
+
+.quiz-option:focus-within {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+html.high-contrast .quiz-option {
+  border-color: #ffffff;
+}
+
+html.high-contrast .quiz-option:hover,
+html.high-contrast .quiz-option:focus-within {
+  border-color: #ffff00;
+  background-color: #000000;
+}
+
+/* Progress indicators with better accessibility */
+[role="progressbar"] {
+  position: relative;
+}
+
+[role="progressbar"]::after {
+  content: attr(aria-valuenow) "% complete";
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.8);
+}
+
+html.screen-reader-optimized [role="progressbar"]::after {
+  clip: rect(0, 0, 0, 0);
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+}
+
+/* Timer with better visibility */
+.timer-critical {
+  animation: pulse-red 1s infinite;
+}
+
+@keyframes pulse-red {
+  0%, 100% { 
+    background-color: rgba(239, 68, 68, 0.2);
+    border-color: #ef4444;
+  }
+  50% { 
+    background-color: rgba(239, 68, 68, 0.4);
+    border-color: #dc2626;
+  }
+}
+
+html.reduce-motion .timer-critical {
+  animation: none;
+  background-color: rgba(239, 68, 68, 0.3) !important;
+  border-color: #ef4444 !important;
+}
+
+/* Improve touch targets for mobile accessibility */
+@media (max-width: 768px) {
+  button,
+  [role="button"],
+  input,
+  select,
+  textarea,
+  a {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .quiz-option {
+    min-height: 60px;
+    padding: 16px;
+  }
+
+  /* Larger tap targets for radio buttons */
+  input[type="radio"] {
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    min-height: 24px;
+  }
+}
+
+/* Custom scrollbar for better visibility */
+html.high-contrast ::-webkit-scrollbar {
+  width: 16px;
+}
+
+html.high-contrast ::-webkit-scrollbar-track {
+  background: #000000;
+  border: 2px solid #ffffff;
+}
+
+html.high-contrast ::-webkit-scrollbar-thumb {
+  background: #ffffff;
+  border: 2px solid #000000;
+}
+
+html.high-contrast ::-webkit-scrollbar-thumb:hover {
+  background: #ffff00;
+}
+
+/* Error and validation states */
+[aria-invalid="true"] {
+  border-color: #ef4444 !important;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2) !important;
+}
+
+html.high-contrast [aria-invalid="true"] {
+  border-color: #ff0000 !important;
+  box-shadow: none !important;
+}
+
+/* Status announcements */
+[aria-live] {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/* Ensure tooltips and popovers are accessible */
+[role="tooltip"] {
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.9);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 1.4;
+  max-width: 300px;
+  word-wrap: break-word;
+}
+
+html.high-contrast [role="tooltip"] {
+  background: #000000;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+
+/* Print styles for accessibility */
+@media print {
+  .skip-link,
+  [aria-hidden="true"],
+  .sr-only {
+    display: none !important;
+  }
+
+  * {
+    background: white !important;
+    color: black !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  a {
+    text-decoration: underline !important;
+  }
+
+  a[href^="http"]:after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+    font-style: italic;
+  }
+}
