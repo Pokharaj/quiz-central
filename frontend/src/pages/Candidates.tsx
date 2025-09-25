@@ -167,23 +167,34 @@ const Candidates: React.FC = () => {
   }
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
+    <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-8 space-y-4 sm:space-y-6">
       {/* Header */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between">
+      <div className="flex flex-col space-y-4 md:flex-row md:items-center md:justify-between md:space-y-0">
         <div>
-          <Typography variant="h1" className="mb-2">
+          <Typography variant="h1" className="text-2xl sm:text-3xl lg:text-4xl mb-2">
             👥 Candidate Results
           </Typography>
-          <Typography variant="body-lg" color="muted">
+          <Typography variant="body-lg" color="muted" className="text-sm sm:text-base">
             Review and analyze candidate performance across all assessments
           </Typography>
         </div>
         
-        <div className="flex items-center space-x-3 mt-4 md:mt-0">
-          <Button variant="outline" size="md" leftIcon={<Download className="w-4 h-4" />}>
-            Export Results
+        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:space-x-3">
+          <Button 
+            variant="outline" 
+            size="md" 
+            leftIcon={<Download className="w-4 h-4" />}
+            className="w-full sm:w-auto min-h-[44px]"
+          >
+            <span className="sm:hidden">Export</span>
+            <span className="hidden sm:inline">Export Results</span>
           </Button>
-          <Button variant="outline" size="md" leftIcon={<BarChart3 className="w-4 h-4" />}>
+          <Button 
+            variant="outline" 
+            size="md" 
+            leftIcon={<BarChart3 className="w-4 h-4" />}
+            className="w-full sm:w-auto min-h-[44px]"
+          >
             Analytics
           </Button>
         </div>
@@ -191,23 +202,23 @@ const Candidates: React.FC = () => {
 
       {/* Filters and Search */}
       <Card>
-        <div className="p-6">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-4">
-            <div className="relative">
+        <div className="p-4 sm:p-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-4">
+            <div className="relative sm:col-span-2 lg:col-span-1">
               <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
               <input
                 type="text"
                 placeholder="Search candidates or quizzes..."
                 value={filters.search}
                 onChange={(e) => setFilters({ ...filters, search: e.target.value })}
-                className="w-full pl-10 pr-4 py-2 bg-dark-900 border border-dark-600 rounded-lg text-gray-100 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500"
+                className="w-full pl-10 pr-4 py-3 bg-dark-900 border border-dark-600 rounded-lg text-gray-100 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500 min-h-[44px]"
               />
             </div>
             
             <select
               value={filters.quiz}
               onChange={(e) => setFilters({ ...filters, quiz: e.target.value })}
-              className="px-3 py-2 bg-dark-900 border border-dark-600 rounded-lg text-gray-100 focus:outline-none focus:ring-2 focus:ring-primary-500"
+              className="px-3 py-3 bg-dark-900 border border-dark-600 rounded-lg text-gray-100 focus:outline-none focus:ring-2 focus:ring-primary-500 min-h-[44px] w-full"
             >
               <option value="all">All Quizzes</option>
               {Array.from(new Set(attempts.map(a => a.quiz.id)))
@@ -220,7 +231,7 @@ const Candidates: React.FC = () => {
                 .filter(Boolean)}
             </select>
             
-            <div className="flex space-x-2">
+            <div className="flex space-x-2 sm:col-span-2 lg:col-span-1">
               <input
                 type="number"
                 placeholder="Min %"
@@ -229,7 +240,7 @@ const Candidates: React.FC = () => {
                   ...filters, 
                   scoreRange: { ...filters.scoreRange, min: parseInt(e.target.value) || 0 }
                 })}
-                className="w-20 px-2 py-2 bg-dark-900 border border-dark-600 rounded-lg text-gray-100 text-sm focus:outline-none focus:ring-2 focus:ring-primary-500"
+                className="flex-1 px-2 py-3 bg-dark-900 border border-dark-600 rounded-lg text-gray-100 text-sm focus:outline-none focus:ring-2 focus:ring-primary-500 min-h-[44px]"
               />
               <input
                 type="number"
@@ -239,7 +250,7 @@ const Candidates: React.FC = () => {
                   ...filters, 
                   scoreRange: { ...filters.scoreRange, max: parseInt(e.target.value) || 100 }
                 })}
-                className="w-20 px-2 py-2 bg-dark-900 border border-dark-600 rounded-lg text-gray-100 text-sm focus:outline-none focus:ring-2 focus:ring-primary-500"
+                className="flex-1 px-2 py-3 bg-dark-900 border border-dark-600 rounded-lg text-gray-100 text-sm focus:outline-none focus:ring-2 focus:ring-primary-500 min-h-[44px]"
               />
             </div>
             
@@ -302,8 +313,8 @@ const Candidates: React.FC = () => {
         </div>
       </Card>
 
-      {/* Results Table */}
-      <Card>
+      {/* Results - Desktop Table */}
+      <Card className="hidden lg:block">
         <div className="overflow-x-auto">
           <table className="w-full">
             <thead className="bg-dark-800 border-b border-dark-700">
@@ -505,6 +516,168 @@ const Candidates: React.FC = () => {
           </div>
         )}
       </Card>
+      
+      {/* Results - Mobile Cards */}
+      <div className="lg:hidden space-y-4">
+        {filteredAttempts.map((attempt) => {
+          const scorePercent = Math.floor((attempt.score / attempt.quiz.questions.length) * 100);
+          const insight = insights.find(i => i.email === attempt.candidateEmail);
+          
+          return (
+            <Card 
+              key={attempt.id} 
+              className={cn(
+                "transition-all duration-200",
+                selectedAttempts.has(attempt.id) && "ring-2 ring-primary-500 bg-primary-500/5"
+              )}
+            >
+              <div className="p-4 space-y-4">
+                {/* Header with selection and candidate info */}
+                <div className="flex items-start space-x-3">
+                  <input
+                    type="checkbox"
+                    checked={selectedAttempts.has(attempt.id)}
+                    onChange={() => handleSelectAttempt(attempt.id)}
+                    className="w-5 h-5 rounded border-dark-600 bg-dark-900 text-primary-500 mt-1 flex-shrink-0"
+                  />
+                  <div className="w-10 h-10 bg-gradient-to-r from-primary-500 to-primary-600 rounded-full flex items-center justify-center text-white font-semibold text-sm flex-shrink-0">
+                    {attempt.candidateName.charAt(0).toUpperCase()}
+                  </div>
+                  <div className="flex-1 min-w-0">
+                    <Typography variant="body" weight="medium" className="mb-1 truncate">
+                      {attempt.candidateName}
+                    </Typography>
+                    <Typography variant="caption" color="muted" className="truncate block">
+                      {attempt.candidateEmail}
+                    </Typography>
+                  </div>
+                  <div className="flex items-center space-x-1 flex-shrink-0">
+                    {attempt.flagged && (
+                      <Flag className="w-4 h-4 text-danger-400" />
+                    )}
+                    <StatusBadge status="complete" size="sm" />
+                  </div>
+                </div>
+                
+                {/* Quiz Info and Score */}
+                <div className="grid grid-cols-2 gap-4">
+                  <div>
+                    <Typography variant="caption" color="muted" className="uppercase tracking-wide text-xs mb-1">
+                      Quiz
+                    </Typography>
+                    <Typography variant="body-sm" className="mb-2 truncate">
+                      {attempt.quiz.title}
+                    </Typography>
+                    <div className="flex items-center space-x-2">
+                      <DifficultyBadge difficulty={attempt.quiz.difficulty} size="xs" />
+                      <Badge variant="default" size="xs">
+                        {attempt.quiz.questions.length}Q
+                      </Badge>
+                    </div>
+                  </div>
+                  
+                  <div className="text-right">
+                    <Typography variant="caption" color="muted" className="uppercase tracking-wide text-xs mb-1">
+                      Score
+                    </Typography>
+                    <div className="flex items-center justify-end space-x-2 mb-2">
+                      {getPerformanceIcon(scorePercent)}
+                      <Typography variant="h4" className={getScoreColor(scorePercent)}>
+                        {scorePercent}%
+                      </Typography>
+                    </div>
+                    <Typography variant="caption" color="muted">
+                      {attempt.score}/{attempt.quiz.questions.length} correct
+                    </Typography>
+                  </div>
+                </div>
+                
+                {/* Time and Date */}
+                <div className="grid grid-cols-2 gap-4">
+                  <div>
+                    <Typography variant="caption" color="muted" className="uppercase tracking-wide text-xs mb-1">
+                      Time Spent
+                    </Typography>
+                    <div className="flex items-center space-x-1">
+                      <Clock className="w-4 h-4 text-gray-400" />
+                      <Typography variant="body-sm">
+                        {Math.floor(attempt.timeSpent / 60)}m {attempt.timeSpent % 60}s
+                      </Typography>
+                    </div>
+                    <Typography variant="caption" color="muted">
+                      of {attempt.quiz.duration}m limit
+                    </Typography>
+                  </div>
+                  
+                  <div className="text-right">
+                    <Typography variant="caption" color="muted" className="uppercase tracking-wide text-xs mb-1">
+                      Completed
+                    </Typography>
+                    <Typography variant="body-sm" className="mb-1">
+                      {format(new Date(attempt.submittedAt), 'MMM dd, yyyy')}
+                    </Typography>
+                    <Typography variant="caption" color="muted">
+                      {formatDistanceToNow(new Date(attempt.submittedAt))} ago
+                    </Typography>
+                  </div>
+                </div>
+                
+                {/* Actions */}
+                <div className="flex space-x-2 pt-2 border-t border-dark-700">
+                  <Button
+                    variant="ghost"
+                    size="sm"
+                    leftIcon={<Eye className="w-4 h-4" />}
+                    onClick={() => {
+                      setSelectedCandidate(insight || null);
+                      setShowInsightsModal(true);
+                    }}
+                    className="flex-1 min-h-[40px]"
+                  >
+                    View Details
+                  </Button>
+                  <Button
+                    variant="ghost"
+                    size="sm"
+                    leftIcon={<Mail className="w-4 h-4" />}
+                    className="flex-1 min-h-[40px]"
+                  >
+                    Contact
+                  </Button>
+                </div>
+              </div>
+            </Card>
+          );
+        })}
+        
+        {filteredAttempts.length === 0 && (
+          <Card>
+            <div className="text-center py-12">
+              <div className="text-6xl mb-4">🔍</div>
+              <Typography variant="h3" className="mb-4">
+                No candidates found
+              </Typography>
+              <Typography variant="body" color="muted" className="mb-6">
+                Try adjusting your search criteria or filters
+              </Typography>
+              <Button 
+                variant="outline"
+                onClick={() => setFilters({
+                  search: '',
+                  quiz: 'all',
+                  scoreRange: { min: 0, max: 100 },
+                  dateRange: 'all',
+                  status: 'all',
+                  flagged: null
+                })}
+                className="w-full sm:w-auto"
+              >
+                Clear All Filters
+              </Button>
+            </div>
+          </Card>
+        )}
+      </div>
 
       {/* Candidate Insights Modal */}
       {showInsightsModal && selectedCandidate && (

@@ -282,50 +282,49 @@ const EnhancedResults: React.FC = () => {
         Skip to quiz results
       </a>
 
-      <main id="main-results-content" className="relative z-10 max-w-6xl mx-auto p-4 md:p-8" role="main" aria-label="Quiz results">
+      <main id="main-results-content" className="relative z-10 max-w-6xl mx-auto p-3 sm:p-4 md:p-8" role="main" aria-label="Quiz results">
         {/* Header */}
-        <div className="text-center mb-8">
+        <div className="text-center mb-6 sm:mb-8">
           <div className="flex items-center justify-center mb-4">
             {isPassed ? (
               <div className={cn(
-                "w-24 h-24 rounded-full flex items-center justify-center",
-                "bg-gradient-to-r from-success-500 to-success-400 shadow-xl",
-                showCelebration && !accessibilitySettings?.reducedMotion && "animate-bounce"
+                "w-20 h-20 sm:w-24 sm:h-24 rounded-full flex items-center justify-center",
+                "bg-gradient-to-r from-success-500 to-success-400 shadow-xl"
               )}>
-                <Trophy className="w-12 h-12 text-white" />
+                <Trophy className="w-10 h-10 sm:w-12 sm:h-12 text-white" />
               </div>
             ) : (
-              <div className="w-24 h-24 rounded-full flex items-center justify-center bg-gradient-to-r from-warning-500 to-warning-400 shadow-xl">
-                <Target className="w-12 h-12 text-white" />
+              <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-full flex items-center justify-center bg-gradient-to-r from-warning-500 to-warning-400 shadow-xl">
+                <Target className="w-10 h-10 sm:w-12 sm:h-12 text-white" />
               </div>
             )}
           </div>
 
-          <Typography variant="h1" className="mb-2">
+          <Typography variant="h1" className="text-2xl sm:text-3xl lg:text-4xl mb-2">
             Quiz Complete!
           </Typography>
           
-          <Typography variant="h4" className={cn("mb-4", performanceMsg.color)}>
+          <Typography variant="h4" className={cn("mb-4 text-lg sm:text-xl", performanceMsg.color)}>
             {performanceMsg.message}
           </Typography>
 
-          <div className="flex items-center justify-center space-x-4 text-sm text-gray-400">
-            <span>{result.quiz.title}</span>
-            <span>•</span>
+          <div className="flex flex-col sm:flex-row items-center justify-center sm:space-x-4 space-y-1 sm:space-y-0 text-xs sm:text-sm text-gray-400">
+            <span className="truncate max-w-xs sm:max-w-none">{result.quiz.title}</span>
+            <span className="hidden sm:inline">•</span>
             <span>{result.totalQuestions} questions</span>
-            <span>•</span>
+            <span className="hidden sm:inline">•</span>
             <span>{formatTime(result.attempt.timeSpent)} elapsed</span>
           </div>
         </div>
 
         {/* Main Results Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 mb-6 sm:mb-8">
           {/* Score Card */}
           <div className="lg:col-span-2">
-            <Card className="text-center p-8">
-              <div className="mb-6">
+            <Card className="text-center p-4 sm:p-6 md:p-8">
+              <div className="mb-4 sm:mb-6">
                 <div className={cn(
-                  "w-32 h-32 rounded-full mx-auto mb-4 flex items-center justify-center text-4xl font-bold relative",
+                  "w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-full mx-auto mb-4 flex items-center justify-center text-2xl sm:text-3xl md:text-4xl font-bold relative",
                   "bg-gradient-to-r from-primary-500 to-primary-400 text-white shadow-xl",
                   !accessibilitySettings?.reducedMotion && "transition-all duration-1000"
                 )}>
@@ -345,23 +344,23 @@ const EnhancedResults: React.FC = () => {
               </div>
 
               {/* Performance Breakdown */}
-              <div className="grid grid-cols-2 gap-4 mb-6">
-                <div className="text-center p-4 bg-dark-800/50 rounded-lg">
-                  <CheckCircle className="w-8 h-8 text-success-400 mx-auto mb-2" />
-                  <Typography variant="h4" className="text-success-400 mb-1">
+              <div className="grid grid-cols-2 gap-3 sm:gap-4 mb-4 sm:mb-6">
+                <div className="text-center p-3 sm:p-4 bg-dark-800/50 rounded-lg">
+                  <CheckCircle className="w-6 h-6 sm:w-8 sm:h-8 text-success-400 mx-auto mb-2" />
+                  <Typography variant="h4" className="text-lg sm:text-xl text-success-400 mb-1">
                     {result.correctAnswers}
                   </Typography>
-                  <Typography variant="caption" color="muted">
+                  <Typography variant="caption" color="muted" className="text-xs sm:text-sm">
                     Correct
                   </Typography>
                 </div>
                 
-                <div className="text-center p-4 bg-dark-800/50 rounded-lg">
-                  <XCircle className="w-8 h-8 text-danger-400 mx-auto mb-2" />
-                  <Typography variant="h4" className="text-danger-400 mb-1">
+                <div className="text-center p-3 sm:p-4 bg-dark-800/50 rounded-lg">
+                  <XCircle className="w-6 h-6 sm:w-8 sm:h-8 text-danger-400 mx-auto mb-2" />
+                  <Typography variant="h4" className="text-lg sm:text-xl text-danger-400 mb-1">
                     {result.totalQuestions - result.correctAnswers}
                   </Typography>
-                  <Typography variant="caption" color="muted">
+                  <Typography variant="caption" color="muted" className="text-xs sm:text-sm">
                     Incorrect
                   </Typography>
                 </div>

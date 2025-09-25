@@ -556,7 +556,7 @@ export const ProgressBar: React.FC<ProgressBarProps> = ({
   className,
   label
 }) => {
-  const percentage = Math.min((value / max) * 100, 100);
+  const percentage = Math.round(Math.min((value / max) * 100, 100));
 
   const sizeClasses = {
     sm: 'h-2',
@@ -578,7 +578,7 @@ export const ProgressBar: React.FC<ProgressBarProps> = ({
           {label && <span className="text-sm font-medium text-gray-300">{label}</span>}
           {showValue && (
             <span className="text-sm text-gray-400">
-              {Math.round(percentage)}%
+              {percentage}%
             </span>
           )}
         </div>
@@ -615,7 +615,7 @@ export const ProgressCircle: React.FC<ProgressCircleProps> = ({
   className,
   label
 }) => {
-  const percentage = Math.min((value / max) * 100, 100);
+  const percentage = Math.round(Math.min((value / max) * 100, 100));
   const radius = (size - strokeWidth) / 2;
   const circumference = radius * 2 * Math.PI;
   const strokeDasharray = circumference;
@@ -662,7 +662,7 @@ export const ProgressCircle: React.FC<ProgressCircleProps> = ({
         {showValue && (
           <div className="absolute inset-0 flex items-center justify-center">
             <span className="text-lg font-bold text-gray-100">
-              {Math.round(percentage)}%
+              {percentage}%
             </span>
           </div>
         )}

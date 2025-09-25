@@ -6,6 +6,14 @@ module.exports = {
   ],
   darkMode: 'class',
   theme: {
+    screens: {
+      'xs': '475px',
+      'sm': '640px',
+      'md': '768px',
+      'lg': '1024px',
+      'xl': '1280px',
+      '2xl': '1536px',
+    },
     extend: {
       colors: {
         // Dynamic role-based colors (will be overridden by CSS custom properties)
@@ -118,16 +126,16 @@ module.exports = {
       },
       
       fontSize: {
-        '2xs': ['0.625rem', { lineHeight: '1rem' }],
-        xs: ['0.75rem', { lineHeight: '1rem' }],
-        sm: ['0.875rem', { lineHeight: '1.25rem' }],
-        base: ['1rem', { lineHeight: '1.5rem' }],
-        lg: ['1.125rem', { lineHeight: '1.75rem' }],
-        xl: ['1.25rem', { lineHeight: '1.75rem' }],
+        '2xs': ['0.625rem', { lineHeight: '0.875rem' }],
+        'xs': ['0.75rem', { lineHeight: '1rem' }],
+        'sm': ['0.875rem', { lineHeight: '1.25rem' }],
+        'base': ['1rem', { lineHeight: '1.5rem' }],
+        'lg': ['1.125rem', { lineHeight: '1.75rem' }],
+        'xl': ['1.25rem', { lineHeight: '1.75rem' }],
         '2xl': ['1.5rem', { lineHeight: '2rem' }],
         '3xl': ['1.875rem', { lineHeight: '2.25rem' }],
         '4xl': ['2.25rem', { lineHeight: '2.5rem' }],
-        '5xl': ['3rem', { lineHeight: '1' }],
+        '5xl': ['3rem', { lineHeight: '1.1' }],
         '6xl': ['3.75rem', { lineHeight: '1' }],
         '7xl': ['4.5rem', { lineHeight: '1' }],
         '8xl': ['6rem', { lineHeight: '1' }],
@@ -146,8 +154,14 @@ module.exports = {
         '8.5': '2.125rem',
         '9.5': '2.375rem',
         '18': '4.5rem',
+        '20': '5rem',
+        '22': '5.5rem',
         '88': '22rem',
-        '128': '32rem'
+        '128': '32rem',
+        // Touch-friendly sizes
+        'touch': '44px',
+        'touch-sm': '40px',
+        'touch-lg': '48px'
       },
       
       boxShadow: {
@@ -182,6 +196,17 @@ module.exports = {
         'xl': '0.75rem',
         '2xl': '1rem',
         '3xl': '1.5rem'
+      },
+      
+      maxWidth: {
+        '8xl': '88rem',
+        '9xl': '96rem',
+      },
+      
+      minHeight: {
+        'touch': '44px',
+        'touch-sm': '40px',
+        'touch-lg': '48px'
       },
       
       animation: {

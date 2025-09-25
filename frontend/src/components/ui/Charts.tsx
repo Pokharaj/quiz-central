@@ -48,11 +48,12 @@ export const PerformanceLineChart: React.FC<{
   data: PerformanceData[];
   title?: string;
   height?: number;
-}> = ({ data, title = "Performance Trend", height = 300 }) => {
+  className?: string;
+}> = ({ data, title = "Performance Trend", height = 300, className }) => {
   const { theme } = useUserRole();
 
   return (
-    <Card>
+    <Card className={className}>
       {title && (
         <CardHeader>
           <CardTitle>{title}</CardTitle>
@@ -100,11 +101,12 @@ export const QuizPerformanceBarChart: React.FC<{
   data: QuizPerformanceData[];
   title?: string;
   height?: number;
-}> = ({ data, title = "Quiz Performance", height = 300 }) => {
+  className?: string;
+}> = ({ data, title = "Quiz Performance", height = 300, className }) => {
   const { theme } = useUserRole();
 
   return (
-    <Card>
+    <Card className={className}>
       {title && (
         <CardHeader>
           <CardTitle>{title}</CardTitle>
@@ -152,9 +154,10 @@ export const DifficultyDistributionChart: React.FC<{
   data: DifficultyData[];
   title?: string;
   height?: number;
-}> = ({ data, title = "Difficulty Distribution", height = 300 }) => {
+  className?: string;
+}> = ({ data, title = "Difficulty Distribution", height = 300, className }) => {
   return (
-    <Card>
+    <Card className={className}>
       {title && (
         <CardHeader>
           <CardTitle>{title}</CardTitle>

@@ -165,15 +165,15 @@ const QuizWizard: React.FC = () => {
     <div className="min-h-screen bg-dark-950">
       {/* Header with Progress */}
       <div className="sticky top-0 bg-dark-900/95 backdrop-blur-xl border-b border-dark-700 z-10">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="py-6">
+        <div className="max-w-6xl mx-auto px-3 sm:px-6 lg:px-8">
+          <div className="py-4 sm:py-6">
             {/* Title and Save Status */}
-            <div className="flex items-center justify-between mb-6">
+            <div className="flex flex-col space-y-4 sm:flex-row sm:items-center sm:justify-between sm:space-y-0 mb-4 sm:mb-6">
               <div>
-                <Typography variant="h2" className="mb-2">
+                <Typography variant="h2" className="text-xl sm:text-2xl lg:text-3xl mb-2">
                   {isEditMode ? 'Edit Quiz' : 'Create New Quiz'}
                 </Typography>
-                <div className="flex items-center space-x-4 text-sm text-gray-400">
+                <div className="flex flex-col space-y-2 sm:flex-row sm:items-center sm:space-y-0 sm:space-x-4 text-sm text-gray-400">
                   <span>Step {currentStep + 1} of {steps.length}</span>
                   {lastSaved && (
                     <div className="flex items-center space-x-2">
@@ -199,13 +199,14 @@ const QuizWizard: React.FC = () => {
                 </div>
               </div>
               
-              <div className="flex items-center space-x-3">
+              <div className="flex flex-col space-y-2 sm:flex-row sm:items-center sm:space-y-0 sm:space-x-3">
                 <Button
                   variant="ghost"
                   size="sm"
                   onClick={() => saveDraft()}
                   disabled={isSaving}
                   leftIcon={<Save className="w-4 h-4" />}
+                  className="w-full sm:w-auto min-h-[40px]"
                 >
                   {isEditMode ? 'Save Changes' : 'Save Draft'}
                 </Button>
@@ -213,6 +214,7 @@ const QuizWizard: React.FC = () => {
                   variant="outline"
                   size="sm"
                   onClick={() => navigate('/quizzes')}
+                  className="w-full sm:w-auto min-h-[40px]"
                 >
                   Cancel
                 </Button>
@@ -220,7 +222,7 @@ const QuizWizard: React.FC = () => {
             </div>
 
             {/* Progress Bar */}
-            <div className="mb-6">
+            <div className="mb-4 sm:mb-6">
               <div className="w-full bg-dark-700 rounded-full h-2 mb-4">
                 <div
                   className="bg-gradient-to-r from-primary-500 to-primary-400 h-2 rounded-full transition-all duration-300"
@@ -241,7 +243,7 @@ const QuizWizard: React.FC = () => {
                       onClick={() => goToStep(index)}
                       disabled={index > currentStep && !step.canSkip}
                       className={cn(
-                        "flex flex-col items-center p-2 rounded-lg transition-all duration-200",
+                        "flex flex-col items-center p-1 sm:p-2 rounded-lg transition-all duration-200 min-w-0",
                         isActive && "text-primary-400 bg-primary-500/10",
                         isCompleted && !isActive && "text-success-400",
                         index > currentStep && !isActive && "text-gray-500",
@@ -249,21 +251,22 @@ const QuizWizard: React.FC = () => {
                       )}
                     >
                       <div className={cn(
-                        "w-10 h-10 rounded-full flex items-center justify-center mb-2 border-2",
+                        "w-8 h-8 sm:w-10 sm:h-10 rounded-full flex items-center justify-center mb-1 sm:mb-2 border-2",
                         isActive && "border-primary-500 bg-primary-500/20",
                         isCompleted && !isActive && "border-success-500 bg-success-500/20",
                         index > currentStep && "border-gray-600"
                       )}>
                         {isCompleted && !isActive ? (
-                          <Check className="w-5 h-5" />
+                          <Check className="w-4 h-4 sm:w-5 sm:h-5" />
                         ) : (
-                          <Icon className="w-5 h-5" />
+                          <Icon className="w-4 h-4 sm:w-5 sm:h-5" />
                         )}
                       </div>
-                      <Typography variant="caption" weight={isActive ? "semibold" : "normal"}>
-                        {step.title}
+                      <Typography variant="caption" weight={isActive ? "semibold" : "normal"} className="text-center text-xs sm:text-sm">
+                        <span className="hidden sm:inline">{step.title}</span>
+                        <span className="sm:hidden">{step.title.split(' ')[0]}</span>
                       </Typography>
-                      <Typography variant="caption" color="muted" className="text-center max-w-20">
+                      <Typography variant="caption" color="muted" className="text-center text-2xs sm:text-xs max-w-16 sm:max-w-20 hidden sm:block">
                         {step.description}
                       </Typography>
                     </button>
@@ -276,7 +279,7 @@ const QuizWizard: React.FC = () => {
       </div>
 
       {/* Main Content */}
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div className="max-w-4xl mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-8">
         {/* Validation Errors */}
         {validationErrors.length > 0 && (
           <Card variant="danger" className="mb-8">
@@ -307,28 +310,32 @@ const QuizWizard: React.FC = () => {
         {currentStep === 3 && <ReviewStep draft={draft} />}
 
         {/* Navigation */}
-        <div className="flex items-center justify-between mt-8 pt-6 border-t border-dark-700">
-          <Button
-            variant="outline"
-            size="md"
-            onClick={previousStep}
-            disabled={isFirstStep}
-            leftIcon={<ChevronLeft className="w-4 h-4" />}
-          >
-            Previous
-          </Button>
-          
-          <div className="flex items-center space-x-3">
-            {currentStep < 2 && (
+        <div className="mt-6 sm:mt-8 pt-4 sm:pt-6 border-t border-dark-700">
+          {/* Mobile Navigation - Stacked */}
+          <div className="flex flex-col space-y-3 sm:hidden">
+            <div className="flex space-x-3">
               <Button
-                variant="ghost"
+                variant="outline"
                 size="md"
-                onClick={() => goToStep(2)}
-                disabled={!canGoNext}
+                onClick={previousStep}
+                disabled={isFirstStep}
+                leftIcon={<ChevronLeft className="w-4 h-4" />}
+                className="flex-1 min-h-[48px]"
               >
-                Skip to Settings
+                Previous
               </Button>
-            )}
+              {currentStep < 2 && (
+                <Button
+                  variant="ghost"
+                  size="md"
+                  onClick={() => goToStep(2)}
+                  disabled={!canGoNext}
+                  className="flex-1 min-h-[48px]"
+                >
+                  Skip
+                </Button>
+              )}
+            </div>
             
             {isLastStep ? (
               <Button
@@ -338,6 +345,7 @@ const QuizWizard: React.FC = () => {
                 loading={isPublishing}
                 disabled={!canGoNext || isPublishing}
                 leftIcon={<Check className="w-4 h-4" />}
+                className="w-full min-h-[48px]"
               >
                 {isPublishing 
                   ? (isEditMode ? 'Updating...' : 'Publishing...') 
@@ -351,10 +359,63 @@ const QuizWizard: React.FC = () => {
                 onClick={handleNext}
                 disabled={!canGoNext}
                 rightIcon={<ChevronRight className="w-4 h-4" />}
+                className="w-full min-h-[48px]"
               >
                 Next
               </Button>
             )}
+          </div>
+          
+          {/* Desktop Navigation - Horizontal */}
+          <div className="hidden sm:flex items-center justify-between">
+            <Button
+              variant="outline"
+              size="md"
+              onClick={previousStep}
+              disabled={isFirstStep}
+              leftIcon={<ChevronLeft className="w-4 h-4" />}
+            >
+              Previous
+            </Button>
+            
+            <div className="flex items-center space-x-3">
+              {currentStep < 2 && (
+                <Button
+                  variant="ghost"
+                  size="md"
+                  onClick={() => goToStep(2)}
+                  disabled={!canGoNext}
+                >
+                  Skip to Settings
+                </Button>
+              )}
+              
+              {isLastStep ? (
+                <Button
+                  variant="primary"
+                  size="md"
+                  onClick={handlePublish}
+                  loading={isPublishing}
+                  disabled={!canGoNext || isPublishing}
+                  leftIcon={<Check className="w-4 h-4" />}
+                >
+                  {isPublishing 
+                    ? (isEditMode ? 'Updating...' : 'Publishing...') 
+                    : (isEditMode ? 'Update Quiz' : 'Publish Quiz')
+                  }
+                </Button>
+              ) : (
+                <Button
+                  variant="primary"
+                  size="md"
+                  onClick={handleNext}
+                  disabled={!canGoNext}
+                  rightIcon={<ChevronRight className="w-4 h-4" />}
+                >
+                  Next
+                </Button>
+              )}
+            </div>
           </div>
         </div>
       </div>
@@ -493,11 +554,13 @@ const QuestionsStep: React.FC<{
   };
 
   return (
-    <div className="space-y-6">
-      <div className="flex items-center justify-between">
+    <div className="space-y-4 sm:space-y-6">
+      <div className="flex flex-col space-y-4 sm:flex-row sm:items-center sm:justify-between sm:space-y-0">
         <div>
-          <Typography variant="h3">Quiz Questions</Typography>
-          <Typography variant="body" color="muted">
+          <Typography variant="h3" className="text-lg sm:text-xl">
+            Quiz Questions
+          </Typography>
+          <Typography variant="body" color="muted" className="text-sm sm:text-base">
             Add questions and configure their options
           </Typography>
         </div>
@@ -506,6 +569,7 @@ const QuestionsStep: React.FC<{
           size="md"
           onClick={addQuestion}
           leftIcon={<Plus className="w-4 h-4" />}
+          className="w-full sm:w-auto min-h-[44px]"
         >
           Add Question
         </Button>
@@ -525,7 +589,7 @@ const QuestionsStep: React.FC<{
           </Button>
         </Card>
       ) : (
-        <div className="space-y-6">
+        <div className="space-y-4 sm:space-y-6">
           {draft.questions.map((question: any, index: number) => (
             <QuestionEditor
               key={question.id}
@@ -573,23 +637,25 @@ const QuestionEditor: React.FC<{
   return (
     <Card>
       <CardHeader>
-        <div className="flex items-center justify-between">
-          <CardTitle>Question {index + 1}</CardTitle>
+        <div className="flex flex-col space-y-3 sm:flex-row sm:items-center sm:justify-between sm:space-y-0">
+          <CardTitle className="text-lg sm:text-xl">
+            Question {index + 1}
+          </CardTitle>
           {canRemove && (
             <Button
               variant="ghost"
               size="sm"
               onClick={onRemove}
               leftIcon={<Trash2 className="w-4 h-4" />}
-              className="text-danger-400 hover:text-danger-300"
+              className="text-danger-400 hover:text-danger-300 w-full sm:w-auto min-h-[40px]"
             >
-              Remove
+              Remove Question
             </Button>
           )}
         </div>
       </CardHeader>
       
-      <div className="p-6 pt-0 space-y-6">
+      <div className="p-4 sm:p-6 pt-0 space-y-4 sm:space-y-6">
         <FormField label="Question" required>
           <Textarea
             value={question.question}
@@ -602,26 +668,27 @@ const QuestionEditor: React.FC<{
         <FormField label="Answer Options" required>
           <div className="space-y-3">
             {question.options.map((option: string, optionIndex: number) => (
-              <div key={optionIndex} className="flex items-center space-x-3">
+              <div key={optionIndex} className="flex items-center space-x-2 sm:space-x-3">
                 <input
                   type="radio"
                   name={`correct-${question.id}`}
                   checked={question.correctAnswer === optionIndex}
                   onChange={() => onUpdate({ correctAnswer: optionIndex })}
-                  className="w-4 h-4 text-primary-500 border-dark-600 bg-dark-900 focus:ring-2 focus:ring-primary-500"
+                  className="w-5 h-5 text-primary-500 border-dark-600 bg-dark-900 focus:ring-2 focus:ring-primary-500 flex-shrink-0"
                 />
                 <Input
                   value={option}
                   onChange={(e) => updateOption(optionIndex, e.target.value)}
                   placeholder={`Option ${optionIndex + 1}`}
-                  className="w-full px-4 py-3 rounded-lg border transition-all duration-200 bg-dark-900 text-gray-100 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-dark-950 border-dark-600 focus:border-primary-500 focus:ring-primary-500 disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="flex-1 min-w-0 px-3 sm:px-4 py-3 rounded-lg border transition-all duration-200 bg-dark-900 text-gray-100 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-dark-950 border-dark-600 focus:border-primary-500 focus:ring-primary-500 disabled:opacity-50 disabled:cursor-not-allowed"
                 />
                 {question.options.length > 2 && (
                   <Button
                     variant="ghost"
                     size="sm"
                     onClick={() => removeOption(optionIndex)}
-                    className="text-danger-400 hover:text-danger-300"
+                    className="text-danger-400 hover:text-danger-300 p-2 flex-shrink-0"
+                    title="Remove option"
                   >
                     <X className="w-4 h-4" />
                   </Button>
@@ -635,6 +702,7 @@ const QuestionEditor: React.FC<{
               size="sm"
               onClick={addOption}
               leftIcon={<Plus className="w-4 h-4" />}
+              className="w-full sm:w-auto min-h-[40px]"
             >
               Add Option
             </Button>
@@ -659,15 +727,17 @@ const SettingsStep: React.FC<{
   updateSettings: (settings: any) => void;
 }> = ({ draft, updateSettings }) => {
   return (
-    <div className="space-y-6">
+    <div className="space-y-4 sm:space-y-6">
       <div>
-        <Typography variant="h3">Quiz Settings</Typography>
-        <Typography variant="body" color="muted">
+        <Typography variant="h3" className="text-lg sm:text-xl">
+          Quiz Settings
+        </Typography>
+        <Typography variant="body" color="muted" className="text-sm sm:text-base">
           Configure how your quiz behaves and appears to candidates
         </Typography>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-6">
         {/* Basic Settings */}
         <Card>
           <CardHeader>
@@ -676,12 +746,12 @@ const SettingsStep: React.FC<{
               <span>Basic Settings</span>
             </CardTitle>
           </CardHeader>
-          <div className="p-6 pt-0 space-y-4">
+          <div className="p-4 sm:p-6 pt-0 space-y-4">
             <FormField label="Difficulty Level">
               <select
                 value={draft.settings.difficulty}
                 onChange={(e) => updateSettings({ difficulty: e.target.value })}
-                className="w-full px-3 py-2 bg-dark-900 border border-dark-600 rounded-lg text-gray-100 focus:outline-none focus:ring-2 focus:ring-primary-500"
+                className="w-full px-3 py-3 bg-dark-900 border border-dark-600 rounded-lg text-gray-100 focus:outline-none focus:ring-2 focus:ring-primary-500 min-h-[44px]"
               >
                 <option value="easy">Easy</option>
                 <option value="medium">Medium</option>
@@ -719,7 +789,7 @@ const SettingsStep: React.FC<{
               <span>Behavior</span>
             </CardTitle>
           </CardHeader>
-          <div className="p-6 pt-0 space-y-4">
+          <div className="p-4 sm:p-6 pt-0 space-y-4">
             <Checkbox
               checked={draft.settings.shuffleQuestions}
               onChange={(checked) => updateSettings({ shuffleQuestions: checked })}
@@ -758,7 +828,7 @@ const SettingsStep: React.FC<{
               <span>Security</span>
             </CardTitle>
           </CardHeader>
-          <div className="p-6 pt-0 space-y-4">
+          <div className="p-4 sm:p-6 pt-0 space-y-4">
             <Checkbox
               checked={draft.settings.timeLimit}
               onChange={(checked) => updateSettings({ timeLimit: checked })}

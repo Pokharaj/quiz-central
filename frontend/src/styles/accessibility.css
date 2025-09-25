@@ -251,25 +251,9 @@ html.high-contrast .quiz-option:focus-within {
   position: relative;
 }
 
-[role="progressbar"]::after {
-  content: attr(aria-valuenow) "% complete";
-  position: absolute;
-  right: 8px;
-  top: 50%;
-  transform: translateY(-50%);
-  font-size: 12px;
-  font-weight: 600;
-  color: white;
-  text-shadow: 0 0 3px rgba(0, 0, 0, 0.8);
-}
+/* Removed problematic ::after pseudo-element that was causing overlapping text */
 
-html.screen-reader-optimized [role="progressbar"]::after {
-  clip: rect(0, 0, 0, 0);
-  position: absolute !important;
-  width: 1px !important;
-  height: 1px !important;
-  overflow: hidden !important;
-}
+/* Removed related screen reader optimized rule */
 
 /* Timer with better visibility */
 .timer-critical {
